@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Ma page</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #5f7fa3; /* bleu légèrement grisé */
+        }
+
+        .top-left {
+            display: flex;
+            gap: 10px;
+            padding: 15px;
+        }
+
+        .content {
+            padding: 40px 15px;
+            font-size: 20px;
+        }
+
+        svg {
+            cursor: pointer;
+        }
+
+        .btn-rect {
+            fill: none;
+            stroke: #5f7fa3;
+            stroke-width: 2;
+            rx: 6;
+            ry: 6;
+        }
+
+        .btn-text {
+            fill: #5f7fa3;
+            font-size: 14px;
+            font-family: Arial, sans-serif;
+            dominant-baseline: middle;
+            text-anchor: middle;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-left">
+        <!-- Bouton FILE -->
+        <svg width="80" height="35">
+            <rect class="btn-rect" x="1" y="1" width="78" height="33"></rect>
+            <text class="btn-text" x="40" y="18">File</text>
+        </svg>
+
+        <!-- Bouton EXIT -->
+        <svg width="80" height="35">
+            <rect class="btn-rect" x="1" y="1" width="78" height="33"></rect>
+            <text class="btn-text" x="40" y="18">Exit</text>
+        </svg>
+    </div>
+
+    <div class="content">
+        Bienvenu sur ma page.
+    </div>
+
+</body>
+</html>
